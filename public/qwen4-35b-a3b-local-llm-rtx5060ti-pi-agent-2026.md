@@ -1,5 +1,5 @@
 ---
-title: "API課金ゼロでここまで動く！Qwen4-35B-A3Bを16GB GPUに載せてpiエージェントを完全自律実行してみた"
+title: API課金ゼロでここまで動く！Qwen4-35B-A3Bを16GB GPUに載せてpiエージェントを完全自律実行してみた
 tags:
   - LLM
   - ローカルLLM
@@ -7,11 +7,13 @@ tags:
   - llama.cpp
   - Agent
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-06T21:03:18+09:00'
+id: 7c659f10133aedd32d41
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![16GB VRAMのトレイの中でActive 3Bだけを動かしSSD上のEngramから知識を引くQwen4-35B-A3Bの概念図](https://raw.githubusercontent.com/lumichy/Qiita/main/public/qwen4-35b-a3b-local-llm-rtx5060ti-pi-agent-2026/cover.jpg)
