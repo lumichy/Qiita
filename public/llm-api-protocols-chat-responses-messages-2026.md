@@ -1,5 +1,5 @@
 ---
-title: 3大LLM APIプロトコル徹底比較：Chat Completions・Responses・Anthropic Messagesの構造と設計思想
+title: 3大LLM APIプロトコル徹底比較：Chat Completions・Responses・Messagesの構造と設計思想
 tags:
   - LLM
   - OpenAI
