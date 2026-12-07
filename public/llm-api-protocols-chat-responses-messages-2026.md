@@ -1,5 +1,5 @@
 ---
-title: "3大LLM APIプロトコル徹底比較：Chat Completions・Responses・Anthropic Messagesの構造と設計思想"
+title: 3大LLM APIプロトコル徹底比較：Chat Completions・Responses・Anthropic Messagesの構造と設計思想
 tags:
   - LLM
   - OpenAI
@@ -7,11 +7,13 @@ tags:
   - API
   - Agent
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-07T21:29:03+09:00'
+id: 598bbbcadfacd27dd839
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![3大LLM APIプロトコル（Chat Completions・Responses・Messages）のデータ構造の違いを比較するイラスト](https://raw.githubusercontent.com/lumichy/Qiita/main/public/llm-api-protocols-chat-responses-messages-2026/cover.jpg)
