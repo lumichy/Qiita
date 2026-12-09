@@ -1,17 +1,19 @@
 ---
-title: "ChromeがP-256認証局を2027年に信頼終了へ：楕円曲線暗号の裏側と量子・PQC移行の全貌"
+title: ChromeがP-256認証局を2027年に信頼終了へ：楕円曲線暗号の裏側と量子・PQC移行の全貌
 tags:
-  - セキュリティ
+  - Security
   - 暗号
   - 量子コンピュータ
   - TLS
-  - PQC
+  - pqc
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-09T13:06:08+09:00'
+id: 4f98e65b6756aba292f5
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![楕円曲線暗号「行きは一瞬、帰りに近道」と2026年12月から2027年3月15日への移行タイムライン](https://raw.githubusercontent.com/lumichy/Qiita/main/public/ecc-quantum-risk-pqc-migration-2026/cover.jpg)
