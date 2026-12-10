@@ -1,5 +1,5 @@
 ---
-title: "NVIDIA・Microsoft・OpenAI・Notionが連合発足！「持ち運べるコンテキスト」とAnthropic不参加の裏側"
+title: NVIDIA・Microsoft・OpenAI・Notionが連合発足！「持ち運べるコンテキスト」とAnthropic不参加の裏側
 tags:
   - AI
   - Agent
@@ -7,11 +7,13 @@ tags:
   - OpenAI
   - NVIDIA
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-10T22:43:08+09:00'
+id: 4561d9f14d73576b3149
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![NVIDIA・Microsoft・OpenAI・Notionが約束した「持ち運べるコンテキスト」とAnthropic空席のカバー図](https://raw.githubusercontent.com/lumichy/Qiita/main/public/interoperable-context-alliance-2026/cover.jpg)
