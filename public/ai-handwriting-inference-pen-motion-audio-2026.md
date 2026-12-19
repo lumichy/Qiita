@@ -1,17 +1,19 @@
 ---
-title: "ペン先なしの動画から筆跡をAI復元！10分正解のGPT-6.3 Astraと50分誤答のGemini Neon"
+title: ペン先なしの動画から筆跡をAI復元！10分正解のGPT-6.3 Astraと50分誤答のGemini Neon
 tags:
   - AI
-  - GPT
+  - gpt
   - Gemini
   - コンピュータビジョン
   - AIエージェント
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-19T10:52:05+09:00'
+id: 99cca006a74292da6307
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![ペン軸の動きと筆記音から見えない筆跡をAI復元する実験のカバー画像](https://raw.githubusercontent.com/lumichy/Qiita/main/public/ai-handwriting-inference-pen-motion-audio-2026/cover.jpg)
