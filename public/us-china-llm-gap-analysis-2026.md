@@ -1,17 +1,19 @@
 ---
-title: "米中LLMの差は再拡大中？2026年末データで解剖する「6〜8か月遅れ」と日本の勝算"
+title: 米中LLMの差は再拡大中？2026年末データで解剖する「6〜8か月遅れ」と日本の勝算
 tags:
   - LLM
   - AI
-  - DeepSeek
+  - deepseek
   - OpenAI
   - 生成AI
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-22T23:58:42+09:00'
+id: e404fb5d3601620cbea5
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![米国の先端計算フロンティアと中国の電力・実空間AIが対峙する二極化のカバー画像](https://raw.githubusercontent.com/lumichy/Qiita/main/public/us-china-llm-gap-analysis-2026/cover.jpg)
